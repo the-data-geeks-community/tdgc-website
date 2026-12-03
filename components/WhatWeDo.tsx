@@ -33,7 +33,7 @@ export default function WhatWeDo() {
   return (
     <section className="bg-white px-6 py-20 md:px-12 md:py-28">
       <div className="mx-auto max-w-6xl">
-        <span className="font-semibold text-brand-green text-sm">
+        <span className="font-semibold font-mono text-brand-green text-sm">
           WHAT WE DO
         </span>
         <h2 className="text-3xl md:text-4xl font-bold text-navy max-w-3xl mt-4 mb-10">
@@ -45,7 +45,7 @@ export default function WhatWeDo() {
               key={card.nos}
               className={`rounded-2xl border border-slate-200 border-t-4 p-6 ${card.border}`}
             >
-              <span className={`font-semibold ${card.numColor}`}>
+              <span className={`font-semibold ${card.numColor} font-mono`}>
                 {card.nos}
               </span>
               <h3 className="text-xl font-bold text-navy">{card.title}</h3>

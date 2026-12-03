@@ -16,7 +16,7 @@ function formatDate(date: string) {
 
 // Cloudinary resizes and compresses from the URL itself
 function cardImage(url: string) {
-  return url.replace("/upload/", "/upload/w_800,h_450,c_fill,f_auto,q_auto/");
+  return url.replace("/upload/", "/upload/w_800,h_320,c_fill,f_auto,q_auto/");
 }
 
 export function MeetingCard({ m }: { m: Meeting }) {
@@ -28,7 +28,7 @@ export function MeetingCard({ m }: { m: Meeting }) {
 
   return (
     <article
-      className={`overflow-hidden rounded-2xl border border-border-soft bg-white ${
+      className={`overflow-hidden rounded-2xl border border-soft bg-white ${
         cancelled ? "opacity-60" : ""
       }`}
     >
@@ -37,8 +37,8 @@ export function MeetingCard({ m }: { m: Meeting }) {
           src={cardImage(m.image)}
           alt={m.name}
           width={800}
-          height={450}
-          className="aspect-video w-full object-cover"
+          height={320}
+          className="h-44 w-full object-cover"
         />
       )}
       <div className="flex gap-5 p-6">
@@ -86,7 +86,7 @@ export default async function Events() {
   return (
     <section id="events" className="bg-soft px-6 py-20 md:px-12 md:py-28">
       <div className="mx-auto max-w-6xl">
-        <span className="text-sm font-semibold text-brand-green">
+        <span className="text-sm font-semibold text-brand-green font-mono">
           UPCOMING MEETINGS
         </span>
         <h2 className="mt-4 text-3xl font-bold text-navy md:text-4xl">
@@ -101,8 +101,8 @@ export default async function Events() {
             No upcoming meetings listed yet. Check back soon.
           </p>
         ) : (
-          <div className="mt-10 grid gap-6 md:grid-cols-2">
-            {upcoming.slice(0, 4).map((m) => (
+          <div className="mt-10 grid grid-cols-[repeat(auto-fit,minmax(300px,1fr))] gap-6">
+            {upcoming.slice(0, 3).map((m) => (
               <MeetingCard key={`${m.date}-${m.name}`} m={m} />
             ))}
           </div>

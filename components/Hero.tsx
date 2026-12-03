@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section className="bg-navy bg-[url('/assets/hero-pattern.svg')] bg-cover bg-right px-6 py-20 md:px-12 md:py-28">
       <div className="mx-auto max-w-6xl">
-        <div className="flex flex-wrap tracking-widest gap-4 mb-6">
+        <div className="flex flex-wrap tracking-widest gap-4 mb-6 font-mono">
           <span className="font-semibold text-[#AFC0DA] text-sm">COLLABORATE</span>
           <span className="font-semibold text-[#AFC0DA] text-sm">LEARN</span>
           <span className="font-semibold text-[#AFC0DA] text-sm">GROW</span>
