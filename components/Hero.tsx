@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Hero() {
   return (
-    <section className="bg-navy bg-[url('/assets/hero-pattern.svg')] bg-cover bg-right px-6 py-20 md:px-12 md:py-28">
+    <section className="bg-navy px-6 py-20 md:bg-[url('/assets/hero-pattern.svg')] md:bg-cover md:bg-right md:px-12 md:py-28">
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-wrap tracking-widest gap-4 mb-6 font-mono">
           <span className="font-semibold text-[#AFC0DA] text-sm">COLLABORATE</span>

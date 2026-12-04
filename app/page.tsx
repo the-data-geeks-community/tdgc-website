@@ -10,7 +10,6 @@ import { Suspense } from "react";
 export default function Home() {
   return (
     <main>
-      <Header />
       <Hero />
       <What_We_Do />
       <Suspense fallback={<section id="events" className="min-h-96 bg-soft" />}>
@@ -22,7 +21,6 @@ export default function Home() {
         <MemberSpotlight />
       </Suspense>
       <HJW />
-      <Footer />
     </main>
   );
 }

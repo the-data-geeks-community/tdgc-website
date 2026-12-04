@@ -21,7 +21,7 @@ export default async function HJW() {
   ];
 
   return (
-    <section className="bg-brand-green px-6 py-20 md:px-12 md:py-28">
+    <section id="join" className="bg-brand-green px-6 py-12 md:px-12 md:py-14">
       <div className="mx-auto max-w-6xl">
         <span className="text-sm font-semibold text-soft font-mono tracking-widest">
           HOW JOINING WORKS

@@ -56,7 +56,7 @@ export default async function MemberSpotlight() {
   const projects = await getProjects();
 
   return (
-    <section id="spotlight" className="bg-white px-6 py-20 md:px-12 md:py-28">
+    <section id="spotlight" className="bg-white px-6 py-12 md:px-12 md:py-14">
       <div className="mx-auto max-w-6xl">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>

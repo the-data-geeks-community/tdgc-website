@@ -84,7 +84,7 @@ export default async function Events() {
   const { upcoming } = splitMeetings(await getMeetings());
 
   return (
-    <section id="events" className="bg-soft px-6 py-20 md:px-12 md:py-28">
+    <section id="events" className="bg-soft px-6 py-12 md:px-12 md:py-14">
       <div className="mx-auto max-w-6xl">
         <span className="text-sm font-semibold text-brand-green font-mono">
           UPCOMING MEETINGS

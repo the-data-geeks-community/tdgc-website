@@ -31,7 +31,7 @@ const cards = [
 
 export default function WhatWeDo() {
   return (
-    <section className="bg-white px-6 py-20 md:px-12 md:py-28">
+    <section className="bg-white px-6 py-12 md:px-12 md:py-14">
       <div className="mx-auto max-w-6xl">
         <span className="font-semibold font-mono text-brand-green text-sm">
           WHAT WE DO
